@@ -1,0 +1,6 @@
+{
+  "name": "FLURE",
+  "description": "Platform interaksi sosial anonim untuk pengguna 18 tahun ke atas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
